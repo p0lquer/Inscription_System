@@ -1,0 +1,20 @@
+.input-error{
+    border-color: red !important;
+    border-style: solid !important;
+}
+
+.input-success{
+    border-color: #2b7204 !important;
+    border-style: solid !important;
+}
+
+/* Switch validation styles */
+.form-check-input.input-error:checked {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.form-check-input.input-success:checked {
+    background-color: #2b7204;
+    border-color: #2b7204;
+}
